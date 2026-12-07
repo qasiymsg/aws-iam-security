@@ -1,0 +1,9 @@
+.DS_Store
+.env*
+*.pem
+*.key
+*.tfstate*
+.aws/
+.venv/
+__pycache__/
+credentials

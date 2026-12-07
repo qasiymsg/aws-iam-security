@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Statement1",
+      "Effect": "Allow",
+      "Action": [
+        "iam:Listusers",
+        "iam:Listroles",
+        "iam:Listpolicies",
+        "iam:Getuser",
+        "iam:Getrole",
+        "iam:Getpolicy"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

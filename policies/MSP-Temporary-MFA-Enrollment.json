@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "CreateOwnMFADevice",
+      "Effect": "Allow",
+      "Action": "iam:CreateVirtualMFADevice",
+      "Resource": "arn:aws:iam::*:mfa/${aws:username}"
+    },
+    {
+      "Sid": "EnableOwnMFADevice",
+      "Effect": "Allow",
+      "Action": "iam:EnableMFADevice",
+      "Resource": "arn:aws:iam::*:user/${aws:username}"
+    }
+  ]
+}
